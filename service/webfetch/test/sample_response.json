@@ -1,0 +1,438 @@
+{
+    "trainBtwnStnsList": [
+        {
+            "sNo": 1,
+            "trainNumber": "06523",
+            "trainName": "SMVB TVCN SPL",
+            "fromStnCode": "SMVB",
+            "toStnCode": "PGT",
+            "arrivalTime": "05:05",
+            "departureTime": "19:25",
+            "distance": 463,
+            "duration": "09:40",
+            "runningMon": "Y",
+            "runningTue": "N",
+            "runningWed": "N",
+            "runningThu": "N",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "N",
+            "avlClasses": [
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Sep 29, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 2,
+            "trainNumber": "16526",
+            "trainName": "KANYAKUMARI EXP",
+            "fromStnCode": "SBC",
+            "toStnCode": "PGT",
+            "arrivalTime": "04:15",
+            "departureTime": "20:10",
+            "distance": 486,
+            "duration": "08:05",
+            "runningMon": "Y",
+            "runningTue": "Y",
+            "runningWed": "Y",
+            "runningThu": "Y",
+            "runningFri": "Y",
+            "runningSat": "Y",
+            "runningSun": "Y",
+            "avlClasses": [
+                "1A",
+                "SL",
+                "3E",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Sep 29, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 3,
+            "trainNumber": "16331",
+            "trainName": "TRIVANDRAM EXP",
+            "fromStnCode": "KJM",
+            "toStnCode": "PGT",
+            "arrivalTime": "23:55",
+            "departureTime": "15:30",
+            "distance": 472,
+            "duration": "08:25",
+            "runningMon": "Y",
+            "runningTue": "N",
+            "runningWed": "N",
+            "runningThu": "N",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "N",
+            "avlClasses": [
+                "SL",
+                "3E",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Sep 29, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 4,
+            "trainNumber": "12684",
+            "trainName": "ERNAKULAM SFEXP",
+            "fromStnCode": "SMVB",
+            "toStnCode": "PGT",
+            "arrivalTime": "02:47",
+            "departureTime": "19:00",
+            "distance": 463,
+            "duration": "07:47",
+            "runningMon": "Y",
+            "runningTue": "Y",
+            "runningWed": "N",
+            "runningThu": "Y",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "N",
+            "avlClasses": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "SUP"
+            ],
+            "journeyDate": "Sep 29, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 5,
+            "trainNumber": "16315",
+            "trainName": "MYS TVCN EXP",
+            "fromStnCode": "KGI",
+            "toStnCode": "PGT",
+            "arrivalTime": "01:30",
+            "departureTime": "14:43",
+            "distance": 498,
+            "duration": "10:47",
+            "runningMon": "Y",
+            "runningTue": "Y",
+            "runningWed": "Y",
+            "runningThu": "Y",
+            "runningFri": "Y",
+            "runningSat": "Y",
+            "runningSun": "Y",
+            "avlClasses": [
+                "CC",
+                "SL",
+                "3E",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Sep 29, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 6,
+            "trainNumber": "16527",
+            "trainName": "YPR KANNUR EXP",
+            "fromStnCode": "YPR",
+            "toStnCode": "PGT",
+            "arrivalTime": "04:50",
+            "departureTime": "20:00",
+            "distance": 442,
+            "duration": "08:50",
+            "runningMon": "Y",
+            "runningTue": "Y",
+            "runningWed": "Y",
+            "runningThu": "Y",
+            "runningFri": "Y",
+            "runningSat": "Y",
+            "runningSun": "Y",
+            "avlClasses": [
+                "1A",
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Sep 29, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 7,
+            "trainNumber": "12677",
+            "trainName": "ERNAKULAM EXP",
+            "fromStnCode": "SMVB",
+            "toStnCode": "PGT",
+            "arrivalTime": "14:02",
+            "departureTime": "06:10",
+            "distance": 426,
+            "duration": "07:52",
+            "runningMon": "Y",
+            "runningTue": "Y",
+            "runningWed": "Y",
+            "runningThu": "Y",
+            "runningFri": "Y",
+            "runningSat": "Y",
+            "runningSun": "Y",
+            "avlClasses": [
+                "CC",
+                "2S"
+            ],
+            "trainType": [
+                "SUP"
+            ],
+            "journeyDate": "Sep 29, 2025 12:00:00 AM"
+        }
+    ],
+    "alternateTrainBtwnStnsList": [
+        {
+            "sNo": 1,
+            "trainNumber": "07313",
+            "trainName": "UBL QLN SPL",
+            "fromStnCode": "SMVB",
+            "toStnCode": "PGT",
+            "arrivalTime": "06:45",
+            "departureTime": "23:10",
+            "distance": 463,
+            "duration": "07:35",
+            "runningMon": "N",
+            "runningTue": "N",
+            "runningWed": "N",
+            "runningThu": "N",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "Y",
+            "avlClasses": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Oct 5, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 2,
+            "trainNumber": "16561",
+            "trainName": "YPR TVCN AC EXP",
+            "fromStnCode": "YPR",
+            "toStnCode": "PGT",
+            "arrivalTime": "23:42",
+            "departureTime": "15:20",
+            "distance": 490,
+            "duration": "08:22",
+            "runningMon": "N",
+            "runningTue": "N",
+            "runningWed": "N",
+            "runningThu": "Y",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "N",
+            "avlClasses": [
+                "1A",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "SUP"
+            ],
+            "journeyDate": "Oct 2, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 3,
+            "trainNumber": "16565",
+            "trainName": "YPR MAQ EXP",
+            "fromStnCode": "YPR",
+            "toStnCode": "PGT",
+            "arrivalTime": "09:32",
+            "departureTime": "23:55",
+            "distance": 493,
+            "duration": "09:37",
+            "runningMon": "N",
+            "runningTue": "N",
+            "runningWed": "N",
+            "runningThu": "N",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "Y",
+            "avlClasses": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Sep 28, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 4,
+            "trainNumber": "16320",
+            "trainName": "TVCN HUMSAFAR",
+            "fromStnCode": "SMVB",
+            "toStnCode": "PGT",
+            "arrivalTime": "02:12",
+            "departureTime": "19:00",
+            "distance": 476,
+            "duration": "07:12",
+            "runningMon": "N",
+            "runningTue": "N",
+            "runningWed": "N",
+            "runningThu": "N",
+            "runningFri": "Y",
+            "runningSat": "N",
+            "runningSun": "Y",
+            "avlClasses": [
+                "SL",
+                "3A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Oct 3, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 5,
+            "trainNumber": "12257",
+            "trainName": "TVCN GARIBRATH",
+            "fromStnCode": "YPR",
+            "toStnCode": "PGT",
+            "arrivalTime": "05:05",
+            "departureTime": "20:45",
+            "distance": 442,
+            "duration": "08:20",
+            "runningMon": "N",
+            "runningTue": "Y",
+            "runningWed": "N",
+            "runningThu": "Y",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "Y",
+            "avlClasses": [
+                "3A"
+            ],
+            "trainType": [
+                "RLM"
+            ],
+            "journeyDate": "Sep 30, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 6,
+            "trainNumber": "06547",
+            "trainName": "SMVB TVCN SPL",
+            "fromStnCode": "SMVB",
+            "toStnCode": "PGT",
+            "arrivalTime": "05:05",
+            "departureTime": "19:25",
+            "distance": 463,
+            "duration": "09:40",
+            "runningMon": "N",
+            "runningTue": "N",
+            "runningWed": "Y",
+            "runningThu": "N",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "N",
+            "avlClasses": [
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Oct 1, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 7,
+            "trainNumber": "06555",
+            "trainName": "SMVB TVCN SPL",
+            "fromStnCode": "SMVB",
+            "toStnCode": "PGT",
+            "arrivalTime": "06:10",
+            "departureTime": "22:00",
+            "distance": 463,
+            "duration": "08:10",
+            "runningMon": "N",
+            "runningTue": "N",
+            "runningWed": "N",
+            "runningThu": "N",
+            "runningFri": "Y",
+            "runningSat": "N",
+            "runningSun": "N",
+            "avlClasses": [
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "EXP"
+            ],
+            "journeyDate": "Oct 3, 2025 12:00:00 AM"
+        },
+        {
+            "sNo": 8,
+            "trainNumber": "12777",
+            "trainName": "UBL TVCN SF EXP",
+            "fromStnCode": "BAW",
+            "toStnCode": "PGT",
+            "arrivalTime": "23:17",
+            "departureTime": "13:40",
+            "distance": 484,
+            "duration": "09:37",
+            "runningMon": "N",
+            "runningTue": "N",
+            "runningWed": "Y",
+            "runningThu": "N",
+            "runningFri": "N",
+            "runningSat": "N",
+            "runningSun": "N",
+            "avlClasses": [
+                "SL",
+                "3E",
+                "3A",
+                "2A"
+            ],
+            "trainType": [
+                "SUP"
+            ],
+            "journeyDate": "Oct 1, 2025 12:00:00 AM"
+        }
+    ],
+    "quotaList": [
+        "GN",
+        "LD",
+        "FT",
+        "DF",
+        "HP",
+        "HO",
+        "SS",
+        "TQ",
+        "YU",
+        "RC",
+        "PH",
+        "RQ",
+        "CQ",
+        "MM",
+        "PT",
+        "DP"
+    ],
+    "timeStamp": "Sep 25, 2025 9:53:15 PM",
+    "generatedTimeStamp": {
+        "year": 2025,
+        "month": 9,
+        "day": 25,
+        "hour": 21,
+        "minute": 53,
+        "second": 15
+    }
+}
